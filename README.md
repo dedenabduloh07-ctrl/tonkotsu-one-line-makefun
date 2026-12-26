@@ -9,4 +9,4 @@ A complete ramen recipe in one sentence under 200 characters: pork-bone broth, s
 Run: `python3 main.py` writes the entry text to `/output/entry.txt`.
 Standard library only, deterministic, no network.
 
-Bounty: https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636
+Entered in the [make.fun bounty](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636).
